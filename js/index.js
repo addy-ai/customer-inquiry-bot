@@ -18,7 +18,7 @@ function getAgentApiBaseUrl(env) {
   if (env === "development") {
     return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
   }
-  return "https://backend-prod-zquodzeuva-uc.a.run.app/api/agent";
+  return "https://api.addy.com/api/agent";
 }
 
 console.log("Data from URL", data)
@@ -36,7 +36,7 @@ let backendAPI =
     ? "http://127.0.0.1:5003/addy-ai-dev/us-central1"
     : (data?.env == "development" || env == "development")
     ? "https://backend-dev-111911035666.us-central1.run.app"
-    : "https://backend-prod-zquodzeuva-uc.a.run.app";
+    : "https://api.addy.com";
 
 if (data?.env == "test-local" || env == "test-local") {
   backendAPI = "http://localhost:8080";
