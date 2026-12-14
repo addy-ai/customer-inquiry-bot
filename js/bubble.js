@@ -29,7 +29,7 @@ function getAgentApiBaseUrl(env) {
     if (env === "development") {
         return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
     }
-    return "https://backend-prod-zquodzeuva-uc.a.run.app/api/agent";
+    return "https://api.addy.com/api/agent";
 }
 
 function getChatbotMountContainer() {
