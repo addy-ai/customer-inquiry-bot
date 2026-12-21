@@ -52,7 +52,7 @@ function getAgentApiBaseUrl(env) {
         return "http://localhost:8080/api/agent";
     }
     if (env === "development") {
-        return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
+        return "https://internal-api-staging.addy.so/api/agent";
     }
     return "https://api.addy.com/api/agent";
 }
@@ -94,7 +94,7 @@ window.addEventListener("load", async function () {
     // Set the CSS variable for primary color
     document.documentElement.style.setProperty('--primary-color', data.primaryColor);
     
-    backendAPI = data.env == "development" ? "https://backend-dev-111911035666.us-central1.run.app" : "https://api.addy.com"
+    backendAPI = data.env == "development" ? "https://internal-api-staging.addy.so" : "https://api.addy.com"
 
     if (data.env == "test-local") {
         backendAPI = "http://localhost:8080";

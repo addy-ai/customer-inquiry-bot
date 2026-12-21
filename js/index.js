@@ -16,7 +16,7 @@ function getAgentApiBaseUrl(env) {
     return "http://localhost:8080/api/agent";
   }
   if (env === "development") {
-    return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
+    return "https://internal-api-staging.addy.so/api/agent";
   }
   return "https://api.addy.com/api/agent";
 }
@@ -29,13 +29,13 @@ let chatbotAPI =
   data?.env == "test"
     ? "http://127.0.0.1:5003/addy-ai-dev/us-central1"
     : (data?.env == "development" || env == "development")
-    ? "https://us-central1-addy-ai-dev.cloudfunctions.net/businessInference/infer"
+    ? "https://internal-api-staging.addy.so/edge/fn/businessInference/infer"
     : "https://us-central1-hey-addy-chatgpt.cloudfunctions.net/businessInference/infer";
 let backendAPI =
   data?.env == "test"
     ? "http://127.0.0.1:5003/addy-ai-dev/us-central1"
     : (data?.env == "development" || env == "development")
-    ? "https://backend-dev-111911035666.us-central1.run.app"
+    ? "https://internal-api-staging.addy.so"
     : "https://api.addy.com";
 
 if (data?.env == "test-local" || env == "test-local") {
