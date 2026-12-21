@@ -27,7 +27,7 @@ function getAgentApiBaseUrl(env) {
         return "http://localhost:8080/api/agent";
     }
     if (env === "development") {
-        return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
+        return "https://internal-api-staging.addy.so/api/agent";
     }
     return "https://api.addy.com/api/agent";
 }
