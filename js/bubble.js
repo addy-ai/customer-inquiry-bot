@@ -7,9 +7,9 @@ function getHostedChatbotBaseUrl(env) {
         return "http://localhost:3000";
     }
     if (env === "development") {
-        return "https://devmail.addy.so";
+        return "https://devmail.addy.com";
     }
-    return "https://app.addy.so";
+    return "https://app.addy.com";
 }
 
 function getHostedChatbotPageUrl(env) {
@@ -27,9 +27,9 @@ function getAgentApiBaseUrl(env) {
         return "http://localhost:8080/api/agent";
     }
     if (env === "development") {
-        return "https://backend-dev-u5fn3il7zq-uc.a.run.app/api/agent";
+        return "https://internal-api-staging.addy.so/api/agent";
     }
-    return "https://backend-prod-zquodzeuva-uc.a.run.app/api/agent";
+    return "https://api.addy.com/api/agent";
 }
 
 function getChatbotMountContainer() {
