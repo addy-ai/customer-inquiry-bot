@@ -30,7 +30,7 @@ let chatbotAPI =
     ? "http://127.0.0.1:5003/addy-ai-dev/us-central1"
     : (data?.env == "development" || env == "development")
     ? "https://internal-api-staging.addy.so/edge/fn/businessInference/infer"
-    : "https://us-central1-hey-addy-chatgpt.cloudfunctions.net/businessInference/infer";
+    : "https://api.addy.com/edge/fn/businessInference/infer";
 let backendAPI =
   data?.env == "test"
     ? "http://127.0.0.1:5003/addy-ai-dev/us-central1"
